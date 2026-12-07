@@ -1,0 +1,119 @@
+[
+  {
+    "sketch": "building",
+    "experiment": "A",
+    "strength": 0.5,
+    "prompt": "photorealistic futuristic office building, glass and steel, daylight",
+    "seed": 42,
+    "steps": 30,
+    "guidance": 7.5,
+    "file": "building_A.png",
+    "safety_flag": [
+      false
+    ]
+  },
+  {
+    "sketch": "building",
+    "experiment": "B",
+    "strength": 1,
+    "prompt": "photorealistic futuristic office building, glass and steel, daylight",
+    "seed": 42,
+    "steps": 30,
+    "guidance": 7.5,
+    "file": "building_B.png",
+    "safety_flag": [
+      false
+    ]
+  },
+  {
+    "sketch": "building",
+    "experiment": "C",
+    "strength": 1,
+    "prompt": "architectural watercolor of a futuristic building",
+    "seed": 42,
+    "steps": 30,
+    "guidance": 7.5,
+    "file": "building_C.png",
+    "safety_flag": [
+      false
+    ]
+  },
+  {
+    "sketch": "car",
+    "experiment": "A",
+    "strength": 0.5,
+    "prompt": "photorealistic silver sports car, studio lighting, side view",
+    "seed": 42,
+    "steps": 30,
+    "guidance": 7.5,
+    "file": "car_A.png",
+    "safety_flag": [
+      false
+    ]
+  },
+  {
+    "sketch": "car",
+    "experiment": "B",
+    "strength": 1,
+    "prompt": "photorealistic silver sports car, studio lighting, side view",
+    "seed": 42,
+    "steps": 30,
+    "guidance": 7.5,
+    "file": "car_B.png",
+    "safety_flag": [
+      false
+    ]
+  },
+  {
+    "sketch": "car",
+    "experiment": "C",
+    "strength": 1,
+    "prompt": "red futuristic sports car, cinematic concept art, side view",
+    "seed": 42,
+    "steps": 30,
+    "guidance": 7.5,
+    "file": "car_C.png",
+    "safety_flag": [
+      false
+    ]
+  },
+  {
+    "sketch": "landscape",
+    "experiment": "A",
+    "strength": 0.5,
+    "prompt": "photorealistic wooden cabin beside a mountain lake, daylight",
+    "seed": 42,
+    "steps": 30,
+    "guidance": 7.5,
+    "file": "landscape_A.png",
+    "safety_flag": [
+      false
+    ]
+  },
+  {
+    "sketch": "landscape",
+    "experiment": "B",
+    "strength": 1,
+    "prompt": "photorealistic wooden cabin beside a mountain lake, daylight",
+    "seed": 42,
+    "steps": 30,
+    "guidance": 7.5,
+    "file": "landscape_B.png",
+    "safety_flag": [
+      false
+    ]
+  },
+  {
+    "sketch": "landscape",
+    "experiment": "C",
+    "strength": 1,
+    "prompt": "oil painting of a mountain cabin beside a lake, sunset",
+    "seed": 42,
+    "steps": 30,
+    "guidance": 7.5,
+    "file": "landscape_C.png",
+    "safety_flag": [
+      false
+    ]
+  }
+]
